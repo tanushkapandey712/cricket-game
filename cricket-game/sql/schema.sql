@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS cricket;
+USE cricket;
+
+CREATE TABLE IF NOT EXISTS cricket (
+    sno INT NOT NULL,
+    date DATE NOT NULL,
+    name VARCHAR(25) NOT NULL,
+    run INT NOT NULL,
+    status VARCHAR(25) NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS sno (id INT NOT NULL);
